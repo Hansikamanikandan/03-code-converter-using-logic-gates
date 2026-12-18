@@ -6,7 +6,7 @@
 
 \<p align="center">
 &#x20; \<strong>DESIGN AND VERIFICATION OF CODE CONVERTERS\</strong>\<br>
-&#x20; Binary to Gray | Gray to Binary | BCD to Excess-3
+&#x20; \<em>Binary to Gray | Gray to Binary | BCD to Excess-3\</em>
 \</p>
 
 ---
@@ -55,7 +55,7 @@ Gray code is a binary numeral system in which two consecutive numbers differ by 
 
 It is also called a unit-distance code.
 
-The conversion follows two simple rules:
+The conversion follows two rules:
 
 1. The most significant bit (MSB) remains unchanged.
 2. Every other Gray bit is obtained by XORing two adjacent binary bits.
@@ -143,7 +143,9 @@ Gray Output = 1110
 
 ### 🎬 Animated Circuit Demonstration
 
-
+\<p align="center">
+&#x20; \<img src="assets/binary-to-gray.gif" width="850" alt="Animated Binary to Gray conversion">
+\</p>
 
 ---
 
@@ -252,7 +254,9 @@ Binary Output = 1011
 
 ### 🎬 Animated Circuit Demonstration
 
-
+\<p align="center">
+&#x20; \<img src="assets/gray-to-binary.gif" width="850" alt="Animated Gray to Binary conversion">
+\</p>
 
 ---
 
@@ -412,7 +416,9 @@ Therefore:
 
 ### 🎬 Animated Circuit Demonstration
 
-
+\<p align="center">
+&#x20; \<img src="assets/bcd-to-excess3.gif" width="850" alt="Animated BCD to Excess-3 conversion">
+\</p>
 
 ---
 
@@ -503,4 +509,4 @@ After completing this experiment, the learner will be able to:
 
 \<p align="center">   \<strong>EXPERIMENT 03 – COMPLETED\</strong>\<br>   Digital Electronics Laboratory\<br>   \<em>Designed and documented by Hansika\</em> \</p>
 
-\
+\<p align="center">   ![Digital Electronics]\([https://img.shields.io/badge/Made%20with-Logic%20Gates-ec4899?style=flat-square](https://img.shields.io/badge/Made%20with-Logic%20Gates-ec4899?style=flat-square))   ![GitHub]\([https://img.shields.io/badge/Documentation-GitHub%20README-181717?style=flat-square](https://img.shields.io/badge/Documentation-GitHub%20README-181717?style=flat-square)) \</p>
